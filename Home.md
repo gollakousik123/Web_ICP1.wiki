@@ -11,6 +11,7 @@ copy the cloning URL from Github
 
 open Github Desktop and clone the Web_ICP1 Repository by using above copied URL
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/cloningToGithubDesktop.PNG)
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/importIntoGithub.PNG)
 
  
 
