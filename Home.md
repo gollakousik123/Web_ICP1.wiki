@@ -25,8 +25,9 @@ Final Remote Github Repository structure
 
 Create an Issue
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/newIssue.PNG)
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/IssueDetails.PNG)
 
-Make the changes mentioned in issue and commit the changes using the issue reference number
+Make the changes mentioned in the issue and commit the changes using the issue reference number
 
 
 
