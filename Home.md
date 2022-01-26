@@ -16,7 +16,10 @@ Open Github Desktop and clone the Web_ICP1 Repository by using the above-copied 
 Create two directories **Documentation** and **Source** in your local Github repository this change in the local repository will not reflect in Git staging as the directories are empty and GitHub does not allow you to add blank folders to your Git repository
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/Directories.PNG)
 
-changes we made in local Repo will reflect in git staging after I added the content to the Documentation and Source directories
+Changes we made in the local Repo will reflect in git staging after I added the content to the Documentation and Source directories.
+Commit the below changes and click on pushToOrigin that will reflect the commits in remote Github Repository
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/pushToGitRespository.PNG)
+
 
 
 
