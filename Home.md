@@ -6,12 +6,19 @@ Click on the `new` icon and name the newly created repository as Web_ICP1.
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/newRepo.PNG)
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/RepoDetails.PNG)
 
-copy the cloning URL from Github
+Copy the cloning URL from Github
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/cloningRepo.PNG)
 
-open Github Desktop and clone the Web_ICP1 Repository by using the above copied URL
+Open Github Desktop and clone the Web_ICP1 Repository by using the above-copied URL
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/cloningToGithubDesktop.PNG)
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/importIntoGithub.PNG)
+
+Create two directories **Documentation** and **Source** in your local Github repository this change in the local repository will not reflect in Git staging as directories are empty and GitHub does not allow you to add blank folders to your Git repository
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/Directories.PNG)
+
+changes we made in local Repo will reflect in git staging after I added the content in to the Documentation and Source directories
+
+
 
  
 
