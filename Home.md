@@ -6,5 +6,8 @@ Click on the `new` icon and name the newly created repository as Web_ICP1.
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/newRepo.PNG)
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/RepoDetails.PNG)
 
+copy the cloning URL from Github
+ 
+
 
 
