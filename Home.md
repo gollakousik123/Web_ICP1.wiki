@@ -20,6 +20,9 @@ Changes we made in the local Repo will reflect in git staging after I added the 
 Commit the below changes and click on pushToOrigin that will reflect the commits in remote Github Repository
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/pushToGitRespository.PNG)
 
+Final Remote Github Repository structure
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/finalRepoStructure.PNG)
+
 
 
 
