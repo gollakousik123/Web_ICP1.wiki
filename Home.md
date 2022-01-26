@@ -27,8 +27,11 @@ Create an Issue
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/newIssue.PNG)
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/IssueDetails.PNG)
 
-Make the changes mentioned in the issue and commit the changes using the issue reference number and close the issue after verifying the committed content
+Make the changes mentioned in the issue commit the changes using the issue reference number and close the issue after verifying the committed content
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/commitReferencingToIssue.PNG)
+
+Fork the existing Repo by clicking on the fork 
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/fork.PNG)
 
 
 
