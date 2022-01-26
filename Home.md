@@ -8,6 +8,10 @@ Click on the `new` icon and name the newly created repository as Web_ICP1.
 
 copy the cloning URL from Github
 ![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/cloningRepo.PNG)
+
+open Github Desktop and clone the Web_ICP1 Repository by using above copied URL
+![](https://github.com/gollakousik123/Web_ICP1/blob/main/Documentation/cloningToGithubDesktop.PNG)
+
  
 
 
